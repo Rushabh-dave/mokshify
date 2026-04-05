@@ -1,0 +1,217 @@
+/* ═══════════════════════════════════════
+   Profile Page Styles
+   ═══════════════════════════════════════ */
+
+.profile-page {
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Profile Header */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 32px;
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--color-border-light);
+  animation: fadeInUp 0.4s ease forwards;
+}
+
+.profile-header__avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-full);
+  background: linear-gradient(135deg, var(--color-saffron) 0%, var(--color-saffron-dark) 100%);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-bold);
+  flex-shrink: 0;
+  box-shadow: var(--shadow-saffron);
+}
+
+.profile-header__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.profile-header__name {
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-bold);
+  color: var(--color-charcoal);
+  margin-bottom: 4px;
+}
+
+.profile-header__role {
+  font-size: var(--fs-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: 2px;
+}
+
+.profile-header__email {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+/* Success message */
+.profile-success {
+  padding: 12px 20px;
+  background: var(--color-success-bg);
+  color: var(--color-success);
+  border-radius: var(--radius-md);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  border: 1px solid rgba(46, 204, 113, 0.15);
+  animation: fadeIn 0.3s ease;
+}
+
+/* Profile Card */
+.profile-card {
+  padding: 32px;
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--color-border-light);
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+.profile-card__title {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  color: var(--color-charcoal);
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+/* Profile Form */
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.profile-form__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.profile-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 8px;
+}
+
+/* Account Info Grid */
+.profile-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.profile-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.profile-info-item__label {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: var(--fw-semibold);
+}
+
+.profile-info-item__value {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-medium);
+  color: var(--color-text);
+}
+
+/* Past order card (user dashboard) */
+.past-order-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--color-border-light);
+  transition: all var(--transition-base);
+  gap: 16px;
+}
+
+.past-order-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.past-order-card__name {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  color: var(--color-charcoal);
+  margin-bottom: 4px;
+}
+
+.past-order-card__pandit {
+  font-size: var(--fs-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: 2px;
+}
+
+.past-order-card__date {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+.past-order-card__video-btn {
+  padding: 8px 16px;
+  background: rgba(250, 129, 18, 0.08);
+  border: 1px solid rgba(250, 129, 18, 0.2);
+  border-radius: var(--radius-full);
+  color: var(--color-saffron);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.past-order-card__video-btn:hover {
+  background: var(--color-saffron);
+  color: var(--color-white);
+  border-color: var(--color-saffron);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+    padding: 24px;
+  }
+
+  .profile-form__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .past-order-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
